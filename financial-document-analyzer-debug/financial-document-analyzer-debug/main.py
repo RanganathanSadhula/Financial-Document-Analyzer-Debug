@@ -3,6 +3,8 @@ from fastapi.responses import JSONResponse
 from typing import List, Optional
 import PyPDF2
 
+import utils.transport
+import utils.session
 app = FastAPI(title="PDF Analyzer API")
 
 # In-memory store for uploaded PDFs
